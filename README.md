@@ -80,18 +80,16 @@ python check_access.py
 
 ## Состав репозитория
 
-```
-server.py            серверная основа: HTTP, SQLite, вход, сеансы, права
-check_access.py      автоматические проверки серверной основы
-web/index.html       экраны входа и кабинета клиента
-web/style.css        оформление: узкий экран, видимый фокус, подписи полей
-web/app.js           обращения к серверу, состояния экрана и ошибки
-web/operator.html    окно оператора
-web/operator.js      логика окна оператора
-Dockerfile           образ с socat-мостом
-.dockerignore        что не попадает в образ
-.gitignore           что не попадает в репозиторий
-```
+- [`server.py`](server.py) — серверная основа: HTTP, SQLite, вход, сеансы, права ролей
+- [`check_access.py`](check_access.py) — 16 автоматических проверок серверной основы
+- [`web/index.html`](web/index.html) — экраны входа и кабинета клиента
+- [`web/style.css`](web/style.css) — оформление: узкий экран, видимый фокус, подписи полей
+- [`web/app.js`](web/app.js) — обращения к серверу, состояния экрана и ошибки
+- [`web/operator.html`](web/operator.html) — окно оператора
+- [`web/operator.js`](web/operator.js) — логика окна оператора
+- [`Dockerfile`](Dockerfile) — образ с мостом `socat`
+- [`.dockerignore`](.dockerignore) — что не попадает в образ
+- [`.gitignore`](.gitignore) — что не попадает в репозиторий
 
 ## Результаты проверки
 
