@@ -1,0 +1,21 @@
+# В образ НЕ попадает:
+runtime/
+__pycache__/
+*.pyc
+.env
+
+# служебное и документация
+.git/
+.gitignore
+_acl_recovery/
+*.cmd
+AGENTS.md
+brief.txt
+API.txt
+Проверки.txt
+README.txt
+REPORT.txt
+
+# файлы самой сборки
+Dockerfile
+.dockerignore
